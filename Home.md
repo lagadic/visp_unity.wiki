@@ -18,4 +18,4 @@ Above figure shows the schematic of interoperability between ViSP and Unity. ViS
 * Garbage collection: Any object created dynamically in C++ will not free the memory until explicitly freed. Therefore, API functions in C++ must also export suitable destructors which can be called by C# script once the use of required methods is complete.
 
 ## Tutorial
-[AprilTag augmented reality tutorial](https://github.com/lagadic/visp_unity/wiki/Build-and-run-aprilTag-augmented-reality-demo)
+Start by looking at this [tutorial](https://github.com/lagadic/visp_unity/wiki/Generating-DLL) which explains how one can generate DLLs to be used in Unity Project using an example.
