@@ -40,6 +40,7 @@ Here, we explain how to generate DLLs for your Unity project using the code avai
 
 ## Using Visual Studio to generate DLL:
 * Open the project in VS by opening the .sln file generated in the build folder.
+* Switch to Release from Debug (default)
 * Build the solution by clicking on "Build Solution" in Build menu. There might be some errors: for example header files not found. In that case, you need to explicitly include the directories that contain the required header files. For example: [Check this image](https://github.com/lagadic/visp_unity/blob/master/wiki/Usage/Error.PNG).
 
 <p align="center">
@@ -51,3 +52,6 @@ Here, we explain how to generate DLLs for your Unity project using the code avai
 <p align="center">
 <img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Usage/8_DLLPresent.PNG" width="400" align="center">
 </p>
+
+## Unity Demo
+After this, you may run the project in Unity. Some important steps are given in the next document: [Running Project in Unity Engine](https://github.com/lagadic/visp_unity/wiki/Running-in-Unity)
