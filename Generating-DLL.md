@@ -1,5 +1,5 @@
 ## Software requirements:
-* Before building solution for application, your computer should have ViSP and some other third party libraries (like OpenCV) installed that may be used in the project. Detailed download and installation tutorials are available on the [ViSP main page](http://visp-doc.inria.fr/doxygen/visp-daily/). _ViSP 3.1.0_ was used for this project.
+* Before building solution for application, your computer should have ViSP and some other third party libraries (like OpenCV) installed that may be used in the project. Detailed download and installation tutorials are available on the [ViSP main page](http://visp-doc.inria.fr/doxygen/visp-daily/).
 * Visual Studio (2015 Community Edition used in our case) should be installed for building the solution and creating dynamic linked library (DLL). 
 * Unity Engine (2017.4.1 used in our case)
 
