@@ -1,6 +1,7 @@
-## Testing the project in Unity
+## 1. Using ViSP Unity wrapper in Unity engine
 
-* Download the unityProject from the [repository](https://github.com/lagadic/visp_unity) and open it in Unity engine.
+This project contains in `unityProject` folder 2 demos that illustrate ViSP Unity wrapper usage. From here we suppose that you followed the previous tutorial that shows how to build `ViSPUnity` plugin.
+* Start Unity engine and Download the unityProject from the [repository](https://github.com/lagadic/visp_unity) and open it in Unity engine.
 * The generated dll (ViSPUnity.dll) should be pasted in the Assets folder.
 * AprilTag can be downloaded from [here](https://april.eecs.umich.edu/software/apriltag/).
 * You should have a similar Unity window opened, as shown below:
