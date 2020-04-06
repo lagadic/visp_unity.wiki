@@ -10,7 +10,7 @@ This project aims to place arbitrary marked objects thanks to AprilTag markers a
 
 A scene created using Unity game engine consists of cameras, lighting and game objects. Unity allows creation and import of assets that influence the visual and behavioral aspects of game objects. A game object’s behavior can be programmed using a C# script. Unity also allows import of plugins which can be called by C# behavior scripts to extend the functionality of Unity SDK. ViSP exports the pose estimation and tracking functionality to the Unity scripts associated with game objects.
 
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/ArchitectureDiagram.png" width="400" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/ArchitectureDiagram.png" width="400" align="center">
 
 Above figure shows the schematic of interoperability between ViSP and Unity. ViSP is implemented in C++ and is therefore unmanaged while the behaviour scripts are in managed C# environment. Therefore, implementation of exported API must take the following into consideration:
 * Data type interoperability: data types of parameters and return values of API functions must be the same in both environments (C# and C++).
