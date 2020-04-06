@@ -1,27 +1,40 @@
-## 1. Using ViSP Unity wrapper in Unity engine
+## Table of contents<a name="Summary"></a> :
+
+1. [Using ViSP Unity wrapper in Unity engine](#usage)<br>
+2. [Unity demonstrations using ViSP](#demo)<br>
+2.1. [AprilTag Augmented Reality demo](#demo-apriltag)<br>
+2.2. [Generic Model-based Tracking demo](#demo-mbt)<br>
+3. [Tips & Tricks](#tips)<br>
+3.1. [Unity crashes on MacOS](#macos-crash)<br>
+
+___
+
+## 1. Using ViSP Unity wrapper in Unity engine <a name="usage"></a>
 
 This project contains in `unityProject` folder 2 demos that illustrate ViSP Unity wrapper usage. From here we suppose that you followed the [previous tutorial](https://github.com/lagadic/visp_unity/wiki/Generating-ViSP-wrapper-plugin) that shows how to build `ViSPUnity` plugin that was installed in `unityProject/Assets/` folder.
 * Start Unity engine and open `$VISP_WS/unityProject`
 * The generated `ViSPUnity` plugin should be visible in the Assets
 
 <p align="center">
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-ViSPUnity-plugin.png" width="400" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-ViSPUnity-plugin.png" width="400" align="center">
 </p>
 
 * 36h11 AprilTag can be downloaded from [here](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-detection-apriltag.html#apriltag_detection_print).
 * In `Assets > Scenes` window you should see 2 scenes corresponding to AprilTag Augmented Reality demo and Generic Model-Based Tracking demo respectively
 
 <p align="center">
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scenes.png" width="400" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-scenes.png" width="400" align="center">
 </p>
 
-## 2. Unity demonstrations using ViSP
-### 2.1. AprilTag Augmented Reality demo
+Return to [table of content](#Summary).
+
+## 2. Unity demonstrations using ViSP <a name="demo"></a>
+### 2.1. AprilTag Augmented Reality demo <a name="demo-apriltag"></a>
 For the first project, go to the folder `Assets/Scenes` and open `scene_ar` by double click.
 * You should have a similar Unity window opened, as shown below:
 
 <p align="center">
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scene_ar.png" width="640" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-scene_ar.png" width="640" align="center">
 </p>
 
 * Click on the `Plane` GameObject in hierarchy and in the inspector window modify some demo settings:
@@ -31,26 +44,28 @@ For the first project, go to the folder `Assets/Scenes` and open `scene_ar` by d
   - Note also the `Debug_display` option that is disabled by default. If enabled it will open a windows in which the current image is displayed with computer vision results that may be useful to understand the low level processing achieved with ViSP.
 
 <p align="center">
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scene_ar-settings.png" width="640" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-scene_ar-settings.png" width="640" align="center">
 </p>
 
 * Notice that the gameObject `Cube` is a child of gameObject `Cube_pivot`. This is done to make sure that the cube rotates around the center of one of the faces.
 
 * The current implementation takes care of position, scaling and rotation of the cube. A small YouTube Video demonstration is also available [here](https://youtu.be/iuD8syhNoGU).
 
-### 2.2. Generic Model-based Tracking demo
+Return to [table of content](#Summary).
+
+### 2.2. Generic Model-based Tracking demo <a name="demo-mbt"></a>
 
 For the second project, go to the folder `Assets/Scenes` and open `scene_mbt` by double click.
 * You should have a similar Unity window opened, as shown below:
 
 <p align="center">
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scene_mbt.png" width="640" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-scene_mbt.png" width="640" align="center">
 </p>
 
 - For this demonstration, we are using a 7cm x 7cm x 7cm cube made from cardboard. A 36h11 AprilTag (4.8cm x 4.8cm) is pasted on one of its faces for tracker initialisation. We strongly recommend to put texture on the other cube faces so that the tracker benefits from keypoint features. Here is a picture for reference:
 
 <p align="center">
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-cube.jpg" width="420" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-cube.jpg" width="420" align="center">
 </p>
 
 * Click on the `Plane` GameObject in hierarchy and in the inspector window modify some demo settings:
@@ -61,7 +76,22 @@ For the second project, go to the folder `Assets/Scenes` and open `scene_mbt` by
   - Note also the `Debug_display` option that is disabled by default. If enabled it will open a windows in which the current image is displayed with computer vision results that may be useful to understand the low level processing achieved with ViSP.
 
 <p align="center">
-<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scene_mbt-settings.png" width="640" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-scene_mbt-settings.png" width="640" align="center">
 </p>
 
 * Now, click play button to start. A small YouTube Video demonstration is also available [here](https://youtu.be/eLG9B7MHixU).
+
+Return to [table of content](#Summary).
+
+## 3. Tips & Tricks <a name="tips"></a>
+### 3.1. Unity crashes on MacOS <a name="macos-crash"></a>
+
+This issue comes from MacOS camera authorization requested before usage in Unity.
+
+The work around is to quit Unity Hub and launch it from a terminal:
+```
+$ /Applications/Unity\ Hub.app/Contents/MacOS/Unity\ Hub
+```
+If this is not enough, try to quit properly your opened applications and restart your computer.
+
+Return to [table of content](#Summary).
