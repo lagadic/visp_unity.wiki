@@ -24,10 +24,10 @@ For the first project, go to the folder `Assets/Scenes` and open `scene_ar` by d
 <img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scene_ar.png" width="640" align="center">
 </p>
 
-* Click on the `Plane` GameObject in hierarchy and modify in the inspector window some demo settings:
+* Click on the `Plane` GameObject in hierarchy and in the inspector window modify some demo settings:
   - The `Tag_size` value according to you printed tag size. This value corresponds to the dimension of the black square in meters. 
   - Optionally you can also modify the values of your camera parameters obtained after [camera calibration](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-calibration-intrinsic.html).
-  - If you have more than one camera attached to your computer, use `Camera_id` to select the camera to use. We print some Logs in `Console` that may help to identify each camera id.
+  - If you have more than one camera attached to your computer, use `Camera_id` to select the camera to use. In the `Console` panel there are some logs that may help to identify each camera id.
   - Note also the `Debug_display` option that is disabled by default. If enabled it will open a windows in which the current image is displayed with computer vision results that may be useful to understand the low level processing achieved with ViSP.
 
 <p align="center">
@@ -47,16 +47,21 @@ For the second project, go to the folder `Assets/Scenes` and open `scene_mbt` by
 <img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scene_mbt.png" width="640" align="center">
 </p>
 
-- For this project demonstration, we are using a 12.5cm x 12.5cm x 12.5cm cube made from cardboard. An AprilTag (8cm x 8cm) is pasted on one of its faces for initialisation of tracker. Here is a photo for reference:
+- For this demonstration, we are using a 7cm x 7cm x 7cm cube made from cardboard. A 36h11 AprilTag (4.8cm x 4.8cm) is pasted on one of its faces for tracker initialisation. We strongly recommend to put texture on the other cube faces so that the tracker benefits from keypoint features. Here is a picture for reference:
 
 <p align="center">
-<img src="https://github.com/MarcPouliquenInria/visp_unity/blob/master/examples/mbtTrackerExamples/cube12x12AprilTag/cube.jpg" width="400" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-cube.jpg" width="420" align="center">
 </p>
 
-* First, click on the 'Plane' GameObject in hierarchy and put in the values for your camera resolution, select the tracker type and select edges visibility in the inspector window:
+* Click on the `Plane` GameObject in hierarchy and in the inspector window modify some demo settings:
+  - The `Tag_size` value according to you printed tag size glued on one cube face. This value corresponds to the dimension of the black square in meters. 
+  - The `Cube_size` value according to your cube. 
+  - Optionally you can also modify the values of your camera parameters obtained after [camera calibration](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-calibration-intrinsic.html).
+  - If you have more than one camera attached to your computer, use `Camera_id` to select the camera to use. In the `Console` panel there are some logs that may help to identify each camera id.
+  - Note also the `Debug_display` option that is disabled by default. If enabled it will open a windows in which the current image is displayed with computer vision results that may be useful to understand the low level processing achieved with ViSP.
 
 <p align="center">
-<img src="https://github.com/redgene/visp_unity/blob/master/wiki/Unity/InspectorWindow_scene_mbt.PNG" width="200" align="center">
+<img src="https://github.com/lagadic/visp_unity/blob/master/wiki/Unity/img-unity-scene_mbt-settings.png" width="640" align="center">
 </p>
 
-* Now, click play button to start. A small YouTube Video demonstration is also available [here](https://www.youtube.com/watch?v=uBRZQMREi-E).
+* Now, click play button to start. A small YouTube Video demonstration is also available [here](https://youtu.be/eLG9B7MHixU).
