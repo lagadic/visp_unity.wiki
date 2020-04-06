@@ -19,4 +19,4 @@ Above figure shows the schematic of interoperability between ViSP and Unity. ViS
 * Garbage collection: any object created dynamically in C++ will not free the memory until explicitly freed. Therefore, API functions in C++ must also export suitable destructors which can be called by C# script once the use of required methods is complete.
 
 ## Tutorial
-Start by looking at this [tutorial](https://github.com/lagadic/visp_unity/wiki/Generating-DLL) which explains how one can generate DLLs to be used in Unity Project using an example.
+Start by looking at this [tutorial](https://github.com/lagadic/visp_unity/wiki/Generating-ViSP-wrapper-plugin) which explains how one can generate ViSP wrapper plugin to be used in Unity Project using an example.
