@@ -92,4 +92,4 @@ Here we explain how to generate and install `ViSPUnity.dll` plugin. Following in
     Documentation is now available in `%VISP_WS%/visp_unity/vispWrapper-build/doc/html/index.html`.
 
 ## 3. Next tutorial: Unity AR Demo
-After this, you may run the project in Unity. Some important steps are given in the next document: [Running Project in Unity Engine](https://github.com/lagadic/visp_unity/wiki/Running-in-Unity)
+After this, you may run the project in Unity. Some important steps are given in the next document: [Running Project in Unity Engine](https://github.com/lagadic/visp_unity/wiki/Unity-AR-demo-using-ViSP)
