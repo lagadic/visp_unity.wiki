@@ -1,7 +1,7 @@
 ## Table of contents<a name="Summary"></a> :
 
 1. [Introduction](#intro)<br>
-2. [Implementation](#Implementation)<br>
+2. [Implementation overview](#Implementation)<br>
 3. [Next tutorial: Generating ViSP wrapper plugin](#next)<br>
 ___
 
@@ -14,7 +14,7 @@ Unity is a cross-platform 3D game engine to build high quality games. Unity engi
 ViSP offers several methods to track and estimate the pose of the camera. Basic methods intend to estimate the camera pose from 2D/3D point correspondences. 2D point coordinates are obtained by detecting and tracking fiducial markers, for instance by [tracking blobs](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-pose-estimation.html) or by [detecting corners of an AprilTag](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-detection-apriltag.html). Advanced methods rely on the knowledge of the CAD model of the object to track. The [model-based tracker](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-tracking-mb-generic.html) allows to track and estimate the camera pose of a markerless object using multiple types of primitives (edges, texture or both).
 Return to [table of content](#Summary).
 
-## 2. Implementation <a name="implementation"></a>
+## 2. Implementation overview <a name="implementation"></a>
 This project aims to place arbitrary marked objects thanks to AprilTag markers at specific places within the virtual-camera field of view. Marked objects are detected, localized and tracked using detection and model-based tracking approaches implemented in ViSP. While Unity supports creation of virtual scenes, it does not have libraries to perform computer vision tasks such as pose estimation and tracking. However, Unity allows integration of 3rd party libraries in the form of plugin (DLLs for dynamically linked libraries under Windows, Bundles under MacOS, or shared libraries under Ubuntu) which can be imported into Unity as Assets. So, it is possible to export ViSP library functions as a plugin and import it in Unity. This combination of Unity and ViSP creates a highly capable AR system.
 
 A scene created using Unity game engine consists of cameras, lighting and game objects. Unity allows creation and import of assets that influence the visual and behavioral aspects of game objects. A game object’s behavior can be programmed using a C# script. Unity also allows import of plugins which can be called by C# behavior scripts to extend the functionality of Unity SDK. ViSP exports the pose estimation and tracking functionality to the Unity scripts associated with game objects.
