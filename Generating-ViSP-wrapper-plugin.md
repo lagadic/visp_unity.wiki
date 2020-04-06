@@ -1,10 +1,22 @@
-## 1. Software requirements:
+## Table of contents<a name="Summary"></a> :
+
+1. [Software requirements](#requirements)<br>
+2. [How to build ViSP wrapper plugin](#plugin)<br>
+2.1. [On Ubuntu](#ubuntu)<br>
+2.2. [On MacOS](#macos)<br>
+2.3. [On Windows](#windows)<br>
+3. [Next tutorial: Unity AR Demo](#next)<br>
+___
+
+## 1. Software requirements <a name="requirements"></a>
 * Before building solution for application, your computer should have ViSP and some other third party libraries (like OpenCV) installed that may be used in the project. Detailed download and installation tutorials are available on the [ViSP main page](http://visp-doc.inria.fr/doxygen/visp-daily/).
 * Unity Engine (2018.4.20f1 or more recent version)
 
-## 2. How to build ViSP wrapper plugin
+Return to [table of content](#Summary).
 
-### 2.1. On Ubuntu
+## 2. How to build ViSP wrapper plugin <a name="plugin"></a>
+
+### 2.1. On Ubuntu <a name="ubuntu"></a>
 
 Here we explain how to generate and install `ViSPUnity.so` plugin:
 - The first step is to build ViSP following [Tutorial: Installation from source for Linux Ubuntu or Debian](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-ubuntu.html). We recall here after the main steps:
@@ -33,7 +45,9 @@ Here we explain how to generate and install `ViSPUnity.so` plugin:
         $ make doc
     Documentation is now available in `$VISP_WS/visp_unity/vispWrapper-build/doc/html/index.html`.
 
-### 2.2. On MacOS
+Return to [table of content](#Summary).
+
+### 2.2. On MacOS <a name="macos"></a>
 
 Here we explain how to generate and install `ViSPUnity.bundle` plugin:
 - The first step is to build ViSP following [Tutorial: Installation from source for OSX with Homebrew](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-osx-homebrew.html). We recall here after the main steps:
@@ -62,7 +76,9 @@ Here we explain how to generate and install `ViSPUnity.bundle` plugin:
         $ make doc
     Documentation is now available in `$VISP_WS/visp_unity/vispWrapper-build/doc/html/index.html`.
 
-### 2.3. On Windows
+Return to [table of content](#Summary).
+
+### 2.3. On Windows <a name="windows"></a>
 
 Here we explain how to generate and install `ViSPUnity.dll` plugin. Following instructions are provided for Visual Studio 2019 (vc16) but could be adpated to any other version easily:
 - The first step is to build ViSP following [Tutorial: Installation from source for Windows with Visual C++ 2019 (vc16)](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-win10-msvc16.html). We recall here after the main steps:
@@ -91,5 +107,9 @@ Here we explain how to generate and install `ViSPUnity.dll` plugin. Following in
         C:\> cmake --build . --config Release --target doc
     Documentation is now available in `%VISP_WS%/visp_unity/vispWrapper-build/doc/html/index.html`.
 
-## 3. Next tutorial: Unity AR Demo
+Return to [table of content](#Summary).
+
+## 3. Next tutorial: Unity AR Demo <a name="next"></a>
 After this, you may run the project in Unity. Some important steps are given in the next document: [Running Project in Unity Engine](https://github.com/lagadic/visp_unity/wiki/Unity-AR-demo-using-ViSP)
+
+Return to [table of content](#Summary).
