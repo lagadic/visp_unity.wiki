@@ -98,7 +98,8 @@ Return to [table of content](#Summary).
 
 ### 3.2. DllNotFoundException: ViSPUnity <a name="DllNotFoundException"></a>
 
-- Check if in `visp_unity/unityProject/Assets/` there is the `ViSPUnity` plugin named `ViSPUnity.dll` under Windows, `ViSPUnity.so` under Ubuntu and `ViSPUnity.bundle` if you are on OSX.
-- If this is the case quit Unity, start Unity and try to run again `unityProject`
+- Check if in `$VISP_WS/visp_unity/unityProject/Assets/` there is the `ViSPUnity` plugin named `ViSPUnity.dll` under Windows, `ViSPUnity.so` under Ubuntu and `ViSPUnity.bundle` if you are on OSX.
+- If the file is missing, it means that you forget to call `make install` after building `vispWrapper` project as explained in the [previous tutorial](https://github.com/lagadic/visp_unity/wiki/Generating-ViSP-wrapper-plugin).
+- If the file is present, quit Unity, start Unity and try to run again `unityProject`.
 
-When you change the code in the wrapper and do a fresh installation using `make install` that copies the bundle in the `unityProject/Assets` folder, you should quit and restart Unity to reload the modified plugin.
+When you change the code in `vispWrapper` project and do a fresh installation using `make install` that copies the bundle in the `unityProject/Assets` folder, you should quit and restart Unity to reload the modified plugin.
