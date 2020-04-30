@@ -96,7 +96,7 @@ Here we explain how to generate and install `ViSPUnity.dll` plugin. Following in
         C:\> cd visp_unity
         C:\> mkdir vispWrapper-build
         C:\> cd vispWrapper-build
-        C:\> cmake -G "Visual Studio 16 2019" -A "x64" %VISP_WS%\vispWrapper -DVISP_DIR=%VISP_WS%\visp-build-vc16\install
+        C:\> cmake -G "Visual Studio 16 2019" -A "x64" %VISP_WS%\visp_unity\vispWrapper -DVISP_DIR=%VISP_WS%\visp-build-vc16\install
         C:\> cmake --build . --config Release
     Here you should find the plugin in `%VISP_WS%/visp_unity/vispWrapper-build/Release/ViSPUnity.dll`
   - Copy the plugin `ViSPUnity.dll` in `%VISP_WS%/visp_unity/unityProject/Assets/` folder running:
