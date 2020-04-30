@@ -94,8 +94,8 @@ Here we explain how to generate and install `ViSPUnity.dll` plugin. Following in
   - Build the wrapper linking to ViSP
 
         C:\> cd visp_unity
-        C:\> mkdir vispWrapper-build
-        C:\> cd vispWrapper-build
+        C:\> mkdir vispWrapper-build-vc16
+        C:\> cd vispWrapper-build-vc16
         C:\> cmake -G "Visual Studio 16 2019" -A "x64" %VISP_WS%\visp_unity\vispWrapper -DVISP_DIR=%VISP_WS%\visp-build-vc16\install
         C:\> cmake --build . --config Release
     Here you should find the plugin in `%VISP_WS%/visp_unity/vispWrapper-build/Release/ViSPUnity.dll`
@@ -105,7 +105,7 @@ Here we explain how to generate and install `ViSPUnity.dll` plugin. Following in
   - You can also build the Doxygen documentation running:
 
         C:\> cmake --build . --config Release --target doc
-    Documentation is now available in `%VISP_WS%/visp_unity/vispWrapper-build/doc/html/index.html`.
+    Documentation is now available in `%VISP_WS%/visp_unity/vispWrapper-build-vc16/doc/html/index.html`.
 
 Return to [table of content](#Summary).
 
