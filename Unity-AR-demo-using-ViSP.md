@@ -11,9 +11,9 @@ ___
 
 ## 1. Using ViSP Unity wrapper in Unity engine <a name="usage"></a>
 
-This project contains in `unityProject` folder 2 demos that illustrate ViSP Unity wrapper usage. From here we suppose that you followed the [previous tutorial](https://github.com/lagadic/visp_unity/wiki/Generating-ViSP-wrapper-plugin) that shows how to build `ViSPUnity` plugin that was installed in `unityProject/Assets/` folder.
+This project contains in `unityProject` folder 2 demos that illustrate ViSP Unity wrapper usage. From here we suppose that you followed the [previous tutorial](https://github.com/lagadic/visp_unity/wiki/Generating-ViSP-wrapper-plugin) that shows how to build `ViSPUnity` plugin that was installed in `$VISP_WS/visp_unity/unityProject/Assets/` folder if you are under Linux/MacOS or in `%VISP_WS%\visp_unity\unityProject\Assets\` folder if you are under Windows.
 * Start Unity engine and open `$VISP_WS/unityProject`
-* The generated `ViSPUnity` plugin should be visible in the Assets
+* The generated `ViSPUnity` plugin should be visible in the Assets folder
 
 <p align="center">
 <img src="https://github.com/lagadic/visp_unity/blob/master/doc/images/img-unity-ViSPUnity-plugin.png" width="800" align="center">
