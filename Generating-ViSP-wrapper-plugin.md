@@ -84,7 +84,7 @@ Here we explain how to generate and install `ViSPUnity.dll` plugin. Following in
 - The first step is to build ViSP following [Tutorial: Installation from source for Windows with Visual C++ 2019 (vc16)](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-win10-msvc16.html). We recall here after the main steps:
   - First [Create a workspace](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-win10-msvc16.html#install_win10_msvc16_ws)
   - Proceed with [Quick ViSP installation](https://visp-doc.inria.fr/doxygen/visp-daily/tutorial-install-win10-msvc16.html#install_win10_msvc16_quick)
-  - From here we suppose that you successfully install ViSP in `%VISP_WS%/visp-build_vc16/install` folder. Thus ViSP shared libraries (DLL) are available in `%VISP_WS%\visp-build-vc16\install\x64\vc16\bin` folder.
+  - From here we suppose that you successfully install ViSP in `%VISP_WS%/visp-build-vc16/install` folder. Thus ViSP shared libraries (DLL) are available in `%VISP_WS%\visp-build-vc16\install\x64\vc16\bin` folder.
 - The second step is to build ViSP wrapper plugin. To this end run the following commands:
   - Download the project
 
@@ -98,7 +98,7 @@ Here we explain how to generate and install `ViSPUnity.dll` plugin. Following in
         C:\> cd vispWrapper-build-vc16
         C:\> cmake -G "Visual Studio 16 2019" -A "x64" ..\vispWrapper -DVISP_DIR=%VISP_WS%\visp-build-vc16\install
         C:\> cmake --build . --config Release
-    Here you should find the plugin in `%VISP_WS%/visp_unity/vispWrapper-build-build-vc16/Release/ViSPUnity.dll`
+    Here you should find the plugin in `%VISP_WS%/visp_unity/vispWrapper-build-vc16/Release/ViSPUnity.dll`
   - Copy the plugin `ViSPUnity.dll` in `%VISP_WS%/visp_unity/unityProject/Assets/` folder running:
 
         C:\> cmake --build . --config Release --target install
